@@ -1,0 +1,17 @@
+{
+  "name": "distributed-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "monolith": "node monolith.js",
+    "micro:gateway": "node micro/gateway.js",
+    "micro:light": "node micro/light.js",
+    "micro:heavy": "node micro/heavy.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "http-proxy-middleware": "^3.0.0",
+    "morgan": "^1.10.0",
+    "cors": "^2.8.5"
+  }
+}
